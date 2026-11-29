@@ -1,7 +1,7 @@
 {
   "version": "2.0.0-realtime-ats",
-  "harvested_at": "2026-11-29T07:32:32.605260+00:00",
-  "pipeline_duration_seconds": 10.1,
+  "harvested_at": "2026-11-29T07:40:57.047598+00:00",
+  "pipeline_duration_seconds": 10.61,
   "total_jobs": 10237,
   "distinct_companies": 548,
   "boards_queried": 590,
@@ -33,7 +33,7 @@
   },
   "payload_metrics": {
     "uncompressed_bytes": 9118940,
-    "compressed_bytes": 818744,
+    "compressed_bytes": 818840,
     "compression_ratio": "91.0%"
   },
   "shards": {
