@@ -1,54 +1,54 @@
 {
   "version": "2.0.0-realtime-ats",
-  "harvested_at": "2026-12-02T21:42:04.327011+00:00",
-  "pipeline_duration_seconds": 11.98,
-  "total_jobs": 8666,
-  "distinct_companies": 542,
+  "harvested_at": "2026-12-03T07:29:59.340241+00:00",
+  "pipeline_duration_seconds": 11.86,
+  "total_jobs": 8629,
+  "distinct_companies": 488,
   "boards_queried": 590,
   "open_feeds_queried": 2,
-  "duplicates_dropped": 244,
+  "duplicates_dropped": 345,
   "max_posting_age_days": 14.0,
-  "visa_sponsorship_jobs": 17,
-  "remote_jobs": 1845,
+  "visa_sponsorship_jobs": 26,
+  "remote_jobs": 1841,
   "regional_slices": {
-    "india": 568,
-    "us": 5698,
-    "europe": 2080,
-    "remote": 1852
+    "india": 607,
+    "us": 5712,
+    "europe": 1986,
+    "remote": 1848
   },
   "freshness_breakdown": {
-    "< 24h": 2135,
-    "< 3d": 2505,
-    "< 7d": 252,
-    "< 14d": 3774
+    "< 24h": 2482,
+    "< 3d": 2513,
+    "< 7d": 195,
+    "< 14d": 3439
   },
   "platform_breakdown": {
-    "GREENHOUSE_ATS": 7083,
-    "ARBEITNOW_DIRECT": 848,
-    "ASHBY_ATS": 496,
-    "SMARTRECRUITERS_ATS": 156,
-    "LEVER_ATS": 52,
-    "WORKABLE_ATS": 27,
+    "GREENHOUSE_ATS": 7140,
+    "SMARTRECRUITERS_ATS": 147,
+    "ASHBY_ATS": 504,
+    "ARBEITNOW_DIRECT": 762,
+    "LEVER_ATS": 51,
+    "WORKABLE_ATS": 21,
     "REMOTIVE_DIRECT": 4
   },
   "payload_metrics": {
-    "uncompressed_bytes": 7614474,
-    "compressed_bytes": 738052,
-    "compression_ratio": "90.3%"
+    "uncompressed_bytes": 7536206,
+    "compressed_bytes": 710117,
+    "compression_ratio": "90.6%"
   },
   "shards": {
     "roles": {
-      "frontend": 106,
-      "backend": 317,
-      "fullstack": 124,
-      "aiml": 1095,
-      "devops": 936
+      "frontend": 96,
+      "backend": 312,
+      "fullstack": 132,
+      "aiml": 979,
+      "devops": 879
     },
     "cities": {
-      "bengaluru": 425,
-      "london": 560,
-      "san_francisco": 2069,
-      "remote": 1852
+      "bengaluru": 472,
+      "london": 506,
+      "san_francisco": 2059,
+      "remote": 1848
     }
   },
   "endpoints": {
