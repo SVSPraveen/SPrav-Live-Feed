@@ -1,54 +1,54 @@
 {
   "version": "2.0.0-realtime-ats",
-  "harvested_at": "2026-12-03T21:36:06.053172+00:00",
-  "pipeline_duration_seconds": 17.49,
-  "total_jobs": 10090,
-  "distinct_companies": 537,
+  "harvested_at": "2026-12-04T07:58:06.062794+00:00",
+  "pipeline_duration_seconds": 9.09,
+  "total_jobs": 9524,
+  "distinct_companies": 544,
   "boards_queried": 590,
   "open_feeds_queried": 2,
-  "duplicates_dropped": 299,
+  "duplicates_dropped": 286,
   "max_posting_age_days": 14.0,
-  "visa_sponsorship_jobs": 24,
+  "visa_sponsorship_jobs": 12,
   "remote_jobs": 1814,
   "regional_slices": {
-    "india": 570,
-    "us": 7176,
-    "europe": 2008,
-    "remote": 1822
+    "india": 546,
+    "us": 6741,
+    "europe": 1895,
+    "remote": 1821
   },
   "freshness_breakdown": {
-    "< 24h": 4353,
-    "< 3d": 2747,
-    "< 7d": 656,
-    "< 14d": 2334
+    "< 24h": 4680,
+    "< 3d": 2161,
+    "< 7d": 1072,
+    "< 14d": 1611
   },
   "platform_breakdown": {
-    "GREENHOUSE_ATS": 8478,
-    "ASHBY_ATS": 500,
-    "ARBEITNOW_DIRECT": 882,
-    "SMARTRECRUITERS_ATS": 149,
-    "LEVER_ATS": 52,
-    "WORKABLE_ATS": 26,
+    "GREENHOUSE_ATS": 7914,
+    "SMARTRECRUITERS_ATS": 153,
+    "ARBEITNOW_DIRECT": 887,
+    "ASHBY_ATS": 493,
+    "LEVER_ATS": 51,
+    "WORKABLE_ATS": 23,
     "REMOTIVE_DIRECT": 3
   },
   "payload_metrics": {
-    "uncompressed_bytes": 9021623,
-    "compressed_bytes": 779556,
-    "compression_ratio": "91.4%"
+    "uncompressed_bytes": 8533057,
+    "compressed_bytes": 758836,
+    "compression_ratio": "91.1%"
   },
   "shards": {
     "roles": {
-      "frontend": 108,
-      "backend": 312,
-      "fullstack": 124,
-      "aiml": 1005,
-      "devops": 930
+      "frontend": 95,
+      "backend": 287,
+      "fullstack": 105,
+      "aiml": 906,
+      "devops": 873
     },
     "cities": {
-      "bengaluru": 434,
-      "london": 519,
-      "san_francisco": 3191,
-      "remote": 1822
+      "bengaluru": 407,
+      "london": 492,
+      "san_francisco": 3041,
+      "remote": 1821
     }
   },
   "endpoints": {
