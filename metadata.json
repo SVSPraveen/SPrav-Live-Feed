@@ -1,0 +1,19 @@
+{
+  "last_updated": "2026-12-05T09:03:50.010Z",
+  "total_companies": 13202,
+  "active_companies": 13202,
+  "total_jobs": 150762,
+  "recruiter_jobs": 0,
+  "source_type": "sprav_sovereign_universe",
+  "platforms": "Greenhouse, Ashby, Lever, Workday, SmartRecruiters, Himalayas, Remotive, Jobicy, Arbeitnow, HN",
+  "quality_metrics": {
+    "active_only": true,
+    "ghost_filtered": true,
+    "spam_filtered": true,
+    "max_age_days": 45
+  },
+  "index_metrics": {
+    "total_terms": 48020,
+    "compressed_bytes": 266401
+  }
+}
