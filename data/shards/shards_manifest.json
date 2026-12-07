@@ -1,0 +1,57 @@
+{
+  "version": "1.0.0-sharded-git-db",
+  "last_updated": "2026-12-07T21:53:33.753Z",
+  "total_jobs": 147002,
+  "roles": {
+    "frontend": {
+      "count": 941,
+      "bytes": 93911
+    },
+    "backend": {
+      "count": 1036,
+      "bytes": 95724
+    },
+    "fullstack": {
+      "count": 2580,
+      "bytes": 241884
+    },
+    "aiml": {
+      "count": 4183,
+      "bytes": 377834
+    },
+    "devops": {
+      "count": 2492,
+      "bytes": 220298
+    },
+    "internships": {
+      "count": 6348,
+      "bytes": 574137
+    },
+    "security": {
+      "count": 2347,
+      "bytes": 202262
+    },
+    "data": {
+      "count": 5072,
+      "bytes": 465297
+    }
+  },
+  "cities": {
+    "bengaluru": {
+      "count": 2743,
+      "bytes": 192556
+    },
+    "london": {
+      "count": 3793,
+      "bytes": 314829
+    },
+    "san_francisco": {
+      "count": 12834,
+      "bytes": 944323
+    },
+    "remote": {
+      "count": 12299,
+      "bytes": 1124754
+    }
+  }
+}
