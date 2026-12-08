@@ -1,54 +1,54 @@
 {
   "version": "2.0.0-realtime-ats",
-  "harvested_at": "2026-12-08T02:05:35.204593+00:00",
-  "pipeline_duration_seconds": 10.39,
-  "total_jobs": 10318,
-  "distinct_companies": 581,
+  "harvested_at": "2026-12-08T05:09:42.813677+00:00",
+  "pipeline_duration_seconds": 5.59,
+  "total_jobs": 10307,
+  "distinct_companies": 583,
   "boards_queried": 590,
   "open_feeds_queried": 2,
-  "duplicates_dropped": 298,
+  "duplicates_dropped": 299,
   "max_posting_age_days": 14.0,
-  "visa_sponsorship_jobs": 60,
-  "remote_jobs": 1728,
+  "visa_sponsorship_jobs": 63,
+  "remote_jobs": 1723,
   "regional_slices": {
-    "india": 566,
-    "us": 7416,
-    "europe": 1973,
-    "remote": 1735
+    "india": 563,
+    "us": 7411,
+    "europe": 1972,
+    "remote": 1730
   },
   "freshness_breakdown": {
-    "< 24h": 1917,
-    "< 3d": 632,
-    "< 7d": 6797,
-    "< 14d": 972
+    "< 24h": 1868,
+    "< 3d": 437,
+    "< 7d": 7024,
+    "< 14d": 978
   },
   "platform_breakdown": {
-    "ASHBY_ATS": 481,
-    "GREENHOUSE_ATS": 8704,
-    "ARBEITNOW_DIRECT": 894,
+    "ASHBY_ATS": 478,
+    "GREENHOUSE_ATS": 8697,
+    "ARBEITNOW_DIRECT": 893,
     "SMARTRECRUITERS_ATS": 157,
     "LEVER_ATS": 54,
     "WORKABLE_ATS": 22,
     "REMOTIVE_DIRECT": 6
   },
   "payload_metrics": {
-    "uncompressed_bytes": 9234219,
-    "compressed_bytes": 806500,
+    "uncompressed_bytes": 9225866,
+    "compressed_bytes": 803737,
     "compression_ratio": "91.3%"
   },
   "shards": {
     "roles": {
-      "frontend": 114,
-      "backend": 364,
-      "fullstack": 142,
-      "aiml": 1008,
-      "devops": 984
+      "frontend": 110,
+      "backend": 360,
+      "fullstack": 140,
+      "aiml": 1007,
+      "devops": 970
     },
     "cities": {
-      "bengaluru": 431,
-      "london": 516,
-      "san_francisco": 3287,
-      "remote": 1735
+      "bengaluru": 430,
+      "london": 517,
+      "san_francisco": 3283,
+      "remote": 1730
     }
   },
   "endpoints": {
