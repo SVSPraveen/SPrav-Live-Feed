@@ -1,0 +1,77 @@
+{
+  "version": "2.0.0-realtime-ats",
+  "harvested_at": "2026-12-08T02:05:35.204593+00:00",
+  "pipeline_duration_seconds": 10.39,
+  "total_jobs": 10318,
+  "distinct_companies": 581,
+  "boards_queried": 590,
+  "open_feeds_queried": 2,
+  "duplicates_dropped": 298,
+  "max_posting_age_days": 14.0,
+  "visa_sponsorship_jobs": 60,
+  "remote_jobs": 1728,
+  "regional_slices": {
+    "india": 566,
+    "us": 7416,
+    "europe": 1973,
+    "remote": 1735
+  },
+  "freshness_breakdown": {
+    "< 24h": 1917,
+    "< 3d": 632,
+    "< 7d": 6797,
+    "< 14d": 972
+  },
+  "platform_breakdown": {
+    "ASHBY_ATS": 481,
+    "GREENHOUSE_ATS": 8704,
+    "ARBEITNOW_DIRECT": 894,
+    "SMARTRECRUITERS_ATS": 157,
+    "LEVER_ATS": 54,
+    "WORKABLE_ATS": 22,
+    "REMOTIVE_DIRECT": 6
+  },
+  "payload_metrics": {
+    "uncompressed_bytes": 9234219,
+    "compressed_bytes": 806500,
+    "compression_ratio": "91.3%"
+  },
+  "shards": {
+    "roles": {
+      "frontend": 114,
+      "backend": 364,
+      "fullstack": 142,
+      "aiml": 1008,
+      "devops": 984
+    },
+    "cities": {
+      "bengaluru": 431,
+      "london": 516,
+      "san_francisco": 3287,
+      "remote": 1735
+    }
+  },
+  "endpoints": {
+    "primary_compressed": "jobs.json.gz",
+    "primary_json": "jobs.json",
+    "compat_latest_gz": "latest.json.gz",
+    "compat_tech_gz": "latest-tech-jobs.json.gz",
+    "slice_india": "slices/feed-india.json.gz",
+    "slice_us": "slices/feed-us.json.gz",
+    "slice_europe": "slices/feed-europe.json.gz",
+    "slice_remote": "slices/feed-remote.json.gz",
+    "shards_roles": {
+      "frontend": "data/shards/roles/frontend.json.gz",
+      "backend": "data/shards/roles/backend.json.gz",
+      "fullstack": "data/shards/roles/fullstack.json.gz",
+      "aiml": "data/shards/roles/aiml.json.gz",
+      "devops": "data/shards/roles/devops.json.gz"
+    },
+    "shards_cities": {
+      "bengaluru": "data/shards/cities/bengaluru.json.gz",
+      "london": "data/shards/cities/london.json.gz",
+      "san_francisco": "data/shards/cities/san_francisco.json.gz",
+      "remote": "data/shards/cities/remote.json.gz"
+    }
+  }
+}
