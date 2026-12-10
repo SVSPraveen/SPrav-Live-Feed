@@ -1,54 +1,54 @@
 {
   "version": "2.0.0-realtime-ats",
-  "harvested_at": "2026-12-09T21:20:16.840856+00:00",
-  "pipeline_duration_seconds": 10.02,
-  "total_jobs": 10395,
-  "distinct_companies": 560,
+  "harvested_at": "2026-12-10T03:09:11.562455+00:00",
+  "pipeline_duration_seconds": 16.12,
+  "total_jobs": 10407,
+  "distinct_companies": 570,
   "boards_queried": 590,
   "open_feeds_queried": 2,
   "duplicates_dropped": 292,
   "max_posting_age_days": 14.0,
-  "visa_sponsorship_jobs": 70,
-  "remote_jobs": 1728,
+  "visa_sponsorship_jobs": 69,
+  "remote_jobs": 1755,
   "regional_slices": {
-    "india": 568,
-    "us": 7476,
-    "europe": 1988,
-    "remote": 1733
+    "india": 567,
+    "us": 7491,
+    "europe": 1982,
+    "remote": 1760
   },
   "freshness_breakdown": {
-    "< 24h": 1513,
-    "< 3d": 2446,
-    "< 7d": 4469,
-    "< 14d": 1967
+    "< 24h": 1424,
+    "< 3d": 2616,
+    "< 7d": 4283,
+    "< 14d": 2084
   },
   "platform_breakdown": {
-    "GREENHOUSE_ATS": 8823,
-    "ASHBY_ATS": 467,
-    "SMARTRECRUITERS_ATS": 158,
-    "ARBEITNOW_DIRECT": 892,
-    "LEVER_ATS": 27,
-    "WORKABLE_ATS": 23,
+    "GREENHOUSE_ATS": 8838,
+    "ASHBY_ATS": 478,
+    "ARBEITNOW_DIRECT": 886,
+    "SMARTRECRUITERS_ATS": 157,
+    "LEVER_ATS": 25,
+    "WORKABLE_ATS": 18,
     "REMOTIVE_DIRECT": 5
   },
   "payload_metrics": {
-    "uncompressed_bytes": 9278996,
-    "compressed_bytes": 816885,
-    "compression_ratio": "91.2%"
+    "uncompressed_bytes": 9288369,
+    "compressed_bytes": 822318,
+    "compression_ratio": "91.1%"
   },
   "shards": {
     "roles": {
-      "frontend": 96,
-      "backend": 371,
-      "fullstack": 117,
-      "aiml": 1004,
-      "devops": 933
+      "frontend": 94,
+      "backend": 369,
+      "fullstack": 115,
+      "aiml": 1020,
+      "devops": 927
     },
     "cities": {
-      "bengaluru": 425,
-      "london": 500,
-      "san_francisco": 3265,
-      "remote": 1733
+      "bengaluru": 423,
+      "london": 491,
+      "san_francisco": 3271,
+      "remote": 1760
     }
   },
   "endpoints": {
