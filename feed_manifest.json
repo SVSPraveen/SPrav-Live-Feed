@@ -1,54 +1,54 @@
 {
   "version": "2.0.0-realtime-ats",
-  "harvested_at": "2026-12-18T08:27:36.656396+00:00",
-  "pipeline_duration_seconds": 10.98,
-  "total_jobs": 11521,
-  "distinct_companies": 569,
+  "harvested_at": "2026-12-18T12:51:53.395862+00:00",
+  "pipeline_duration_seconds": 10.19,
+  "total_jobs": 11348,
+  "distinct_companies": 576,
   "boards_queried": 590,
   "open_feeds_queried": 2,
-  "duplicates_dropped": 315,
+  "duplicates_dropped": 309,
   "max_posting_age_days": 14.0,
-  "visa_sponsorship_jobs": 25,
-  "remote_jobs": 1895,
+  "visa_sponsorship_jobs": 16,
+  "remote_jobs": 1884,
   "regional_slices": {
-    "india": 535,
-    "us": 8353,
-    "europe": 2257,
-    "remote": 1901
+    "india": 518,
+    "us": 8218,
+    "europe": 2241,
+    "remote": 1890
   },
   "freshness_breakdown": {
-    "< 24h": 1913,
-    "< 3d": 3347,
-    "< 7d": 3847,
-    "< 14d": 2414
+    "< 24h": 1851,
+    "< 3d": 3385,
+    "< 7d": 3869,
+    "< 14d": 2243
   },
   "platform_breakdown": {
-    "GREENHOUSE_ATS": 9762,
-    "SMARTRECRUITERS_ATS": 178,
-    "ARBEITNOW_DIRECT": 876,
-    "ASHBY_ATS": 661,
-    "LEVER_ATS": 33,
-    "WORKABLE_ATS": 4,
-    "REMOTIVE_DIRECT": 7
+    "GREENHOUSE_ATS": 9578,
+    "SMARTRECRUITERS_ATS": 183,
+    "ASHBY_ATS": 663,
+    "ARBEITNOW_DIRECT": 880,
+    "LEVER_ATS": 32,
+    "REMOTIVE_DIRECT": 8,
+    "WORKABLE_ATS": 4
   },
   "payload_metrics": {
-    "uncompressed_bytes": 10204223,
-    "compressed_bytes": 904384,
-    "compression_ratio": "91.1%"
+    "uncompressed_bytes": 10061689,
+    "compressed_bytes": 902020,
+    "compression_ratio": "91.0%"
   },
   "shards": {
     "roles": {
-      "frontend": 100,
-      "backend": 324,
-      "fullstack": 114,
-      "aiml": 1223,
-      "devops": 1068
+      "frontend": 103,
+      "backend": 293,
+      "fullstack": 112,
+      "aiml": 1198,
+      "devops": 1048
     },
     "cities": {
-      "bengaluru": 406,
-      "london": 599,
-      "san_francisco": 3442,
-      "remote": 1901
+      "bengaluru": 392,
+      "london": 589,
+      "san_francisco": 3386,
+      "remote": 1890
     }
   },
   "endpoints": {
