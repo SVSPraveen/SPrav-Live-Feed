@@ -1,8 +1,8 @@
 {
   "version": "2.0.0-realtime-ats",
-  "harvested_at": "2026-12-24T22:58:36.442626+00:00",
-  "pipeline_duration_seconds": 6.45,
-  "total_jobs": 10596,
+  "harvested_at": "2026-12-24T23:04:08.164482+00:00",
+  "pipeline_duration_seconds": 10.75,
+  "total_jobs": 10595,
   "distinct_companies": 530,
   "boards_queried": 590,
   "open_feeds_queried": 2,
@@ -12,28 +12,28 @@
   "remote_jobs": 2054,
   "regional_slices": {
     "india": 541,
-    "us": 7452,
+    "us": 7451,
     "europe": 2219,
     "remote": 2063
   },
   "freshness_breakdown": {
-    "< 24h": 728,
-    "< 3d": 4844,
-    "< 7d": 1258,
+    "< 24h": 727,
+    "< 3d": 4842,
+    "< 7d": 1260,
     "< 14d": 3766
   },
   "platform_breakdown": {
+    "ASHBY_ATS": 641,
     "ARBEITNOW_DIRECT": 890,
     "GREENHOUSE_ATS": 8835,
-    "ASHBY_ATS": 642,
     "SMARTRECRUITERS_ATS": 180,
     "LEVER_ATS": 31,
     "WORKABLE_ATS": 13,
     "REMOTIVE_DIRECT": 5
   },
   "payload_metrics": {
-    "uncompressed_bytes": 9453020,
-    "compressed_bytes": 828285,
+    "uncompressed_bytes": 9451858,
+    "compressed_bytes": 828502,
     "compression_ratio": "91.2%"
   },
   "shards": {
@@ -42,7 +42,7 @@
       "backend": 266,
       "fullstack": 120,
       "aiml": 1178,
-      "devops": 989
+      "devops": 990
     },
     "cities": {
       "bengaluru": 409,
