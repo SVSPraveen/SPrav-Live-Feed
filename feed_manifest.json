@@ -1,54 +1,54 @@
 {
   "version": "2.0.0-realtime-ats",
-  "harvested_at": "2026-12-28T19:13:41.041206+00:00",
-  "pipeline_duration_seconds": 7.84,
-  "total_jobs": 9824,
-  "distinct_companies": 536,
+  "harvested_at": "2026-12-28T22:31:39.919261+00:00",
+  "pipeline_duration_seconds": 12.86,
+  "total_jobs": 9503,
+  "distinct_companies": 522,
   "boards_queried": 590,
   "open_feeds_queried": 2,
-  "duplicates_dropped": 210,
+  "duplicates_dropped": 202,
   "max_posting_age_days": 14.0,
-  "visa_sponsorship_jobs": 21,
-  "remote_jobs": 1906,
+  "visa_sponsorship_jobs": 20,
+  "remote_jobs": 1828,
   "regional_slices": {
-    "india": 466,
-    "us": 6927,
-    "europe": 2078,
-    "remote": 1912
+    "india": 413,
+    "us": 6721,
+    "europe": 2025,
+    "remote": 1834
   },
   "freshness_breakdown": {
-    "< 24h": 409,
-    "< 3d": 493,
-    "< 7d": 4910,
-    "< 14d": 4012
+    "< 24h": 524,
+    "< 3d": 447,
+    "< 7d": 4718,
+    "< 14d": 3814
   },
   "platform_breakdown": {
-    "GREENHOUSE_ATS": 8175,
-    "SMARTRECRUITERS_ATS": 175,
-    "ASHBY_ATS": 541,
-    "ARBEITNOW_DIRECT": 891,
+    "GREENHOUSE_ATS": 7894,
+    "ASHBY_ATS": 524,
+    "SMARTRECRUITERS_ATS": 174,
+    "ARBEITNOW_DIRECT": 870,
     "LEVER_ATS": 27,
     "WORKABLE_ATS": 13,
-    "REMOTIVE_DIRECT": 2
+    "REMOTIVE_DIRECT": 1
   },
   "payload_metrics": {
-    "uncompressed_bytes": 8816751,
-    "compressed_bytes": 763722,
+    "uncompressed_bytes": 8536468,
+    "compressed_bytes": 743044,
     "compression_ratio": "91.3%"
   },
   "shards": {
     "roles": {
-      "frontend": 75,
-      "backend": 234,
-      "fullstack": 96,
-      "aiml": 1078,
-      "devops": 938
+      "frontend": 71,
+      "backend": 214,
+      "fullstack": 99,
+      "aiml": 1034,
+      "devops": 910
     },
     "cities": {
-      "bengaluru": 333,
-      "london": 546,
-      "san_francisco": 3015,
-      "remote": 1912
+      "bengaluru": 284,
+      "london": 518,
+      "san_francisco": 2924,
+      "remote": 1834
     }
   },
   "endpoints": {
