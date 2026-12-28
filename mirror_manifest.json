@@ -1,30 +1,30 @@
 {
-  "updated_at": "2026-12-27T23:52:47.443Z",
-  "total_jobs": 155467,
-  "companies_count": 15219,
+  "updated_at": "2026-12-28T06:31:11.740Z",
+  "total_jobs": 154998,
+  "companies_count": 15205,
   "boards_scraped": 820,
   "chunks_count": 7,
   "hygiene_metrics": {
-    "totalRaw": 423436,
-    "cleanCount": 155467,
-    "droppedInactive": 196300,
-    "droppedGhost": 320,
+    "totalRaw": 422777,
+    "cleanCount": 154998,
+    "droppedInactive": 196298,
+    "droppedGhost": 310,
     "droppedSpam": 42,
-    "droppedDuplicates": 71307
+    "droppedDuplicates": 71129
   },
   "index_metrics": {
-    "total_terms": 48548,
-    "compressed_bytes": 271035
+    "total_terms": 48461,
+    "compressed_bytes": 270477
   },
   "sources_breakdown": {
-    "direct_ats_boards": 29901,
-    "workday_enterprise": 120,
+    "direct_ats_boards": 29222,
+    "workday_enterprise": 180,
     "smartrecruiters_enterprise": 300,
-    "simplify_community": 14875,
-    "open_apis": 3240,
+    "simplify_community": 14896,
+    "open_apis": 3179,
     "universe_stream": 375000,
-    "unique_published": 155467,
-    "distinct_companies": 15219
+    "unique_published": 154998,
+    "distinct_companies": 15205
   },
   "version": "1.0.0-universe"
 }

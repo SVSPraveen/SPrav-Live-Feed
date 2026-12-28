@@ -1,9 +1,9 @@
 {
   "version": "1.0.0-edge-index",
-  "last_updated": "2026-12-27T23:52:46.356Z",
-  "total_jobs": 155467,
+  "last_updated": "2026-12-28T06:31:10.690Z",
+  "total_jobs": 154998,
   "total_chunks": 7,
-  "total_terms": 48548,
-  "uncompressed_bytes": 847557,
-  "compressed_bytes": 271035
+  "total_terms": 48461,
+  "uncompressed_bytes": 845784,
+  "compressed_bytes": 270477
 }
