@@ -1,57 +1,57 @@
 {
   "version": "1.0.0-sharded-git-db",
-  "last_updated": "2026-12-27T23:52:47.443Z",
-  "total_jobs": 155467,
+  "last_updated": "2026-12-28T06:31:11.740Z",
+  "total_jobs": 154998,
   "roles": {
     "frontend": {
-      "count": 1163,
-      "bytes": 101915
+      "count": 1154,
+      "bytes": 100458
     },
     "backend": {
-      "count": 1067,
-      "bytes": 89498
+      "count": 1066,
+      "bytes": 89422
     },
     "fullstack": {
-      "count": 2653,
-      "bytes": 228546
+      "count": 2646,
+      "bytes": 227619
     },
     "aiml": {
-      "count": 4444,
-      "bytes": 387639
+      "count": 4432,
+      "bytes": 387142
     },
     "devops": {
-      "count": 2509,
-      "bytes": 212670
+      "count": 2511,
+      "bytes": 212961
     },
     "internships": {
-      "count": 6411,
-      "bytes": 554538
+      "count": 6396,
+      "bytes": 552729
     },
     "security": {
-      "count": 2502,
-      "bytes": 208559
+      "count": 2498,
+      "bytes": 208370
     },
     "data": {
-      "count": 5246,
-      "bytes": 453860
+      "count": 5198,
+      "bytes": 450423
     }
   },
   "cities": {
     "bengaluru": {
-      "count": 2957,
-      "bytes": 184202
+      "count": 2920,
+      "bytes": 182236
     },
     "london": {
-      "count": 5592,
-      "bytes": 403430
+      "count": 5574,
+      "bytes": 401967
     },
     "san_francisco": {
-      "count": 13596,
-      "bytes": 948074
+      "count": 13574,
+      "bytes": 944450
     },
     "remote": {
-      "count": 14202,
-      "bytes": 1186206
+      "count": 14128,
+      "bytes": 1178313
     }
   }
 }

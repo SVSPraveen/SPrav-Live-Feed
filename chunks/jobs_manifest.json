@@ -8,10 +8,10 @@
     "jobs_chunk_5.json.gz",
     "jobs_chunk_6.json.gz"
   ],
-  "totalJobs": 155467,
+  "totalJobs": 154998,
   "chunkSize": 25000,
   "totalChunks": 7,
-  "distinctCompanies": 15219,
-  "last_updated": "2026-12-27T23:52:44.712Z",
+  "distinctCompanies": 15205,
+  "last_updated": "2026-12-28T06:31:09.218Z",
   "version": "1.0.0-sovereign"
 }
