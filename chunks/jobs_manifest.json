@@ -1,0 +1,16 @@
+{
+  "chunks": [
+    "jobs_chunk_0.json.gz",
+    "jobs_chunk_1.json.gz",
+    "jobs_chunk_2.json.gz",
+    "jobs_chunk_3.json.gz",
+    "jobs_chunk_4.json.gz",
+    "jobs_chunk_5.json.gz"
+  ],
+  "totalJobs": 145097,
+  "chunkSize": 25000,
+  "totalChunks": 6,
+  "distinctCompanies": 13520,
+  "last_updated": "2026-12-29T23:38:02.595Z",
+  "version": "1.0.0-sovereign"
+}
