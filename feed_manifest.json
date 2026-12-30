@@ -1,54 +1,54 @@
 {
   "version": "2.0.0-realtime-ats",
-  "harvested_at": "2026-12-30T06:35:21.322299+00:00",
-  "pipeline_duration_seconds": 9.2,
-  "total_jobs": 8451,
-  "distinct_companies": 594,
+  "harvested_at": "2026-12-30T11:59:02.130443+00:00",
+  "pipeline_duration_seconds": 11.84,
+  "total_jobs": 8432,
+  "distinct_companies": 560,
   "boards_queried": 590,
   "open_feeds_queried": 2,
-  "duplicates_dropped": 165,
+  "duplicates_dropped": 176,
   "max_posting_age_days": 14.0,
-  "visa_sponsorship_jobs": 25,
-  "remote_jobs": 1636,
+  "visa_sponsorship_jobs": 23,
+  "remote_jobs": 1633,
   "regional_slices": {
-    "india": 354,
-    "us": 5950,
-    "europe": 1824,
-    "remote": 1639
+    "india": 353,
+    "us": 5959,
+    "europe": 1801,
+    "remote": 1636
   },
   "freshness_breakdown": {
-    "< 24h": 1175,
-    "< 3d": 535,
-    "< 7d": 747,
-    "< 14d": 5994
+    "< 24h": 1114,
+    "< 3d": 627,
+    "< 7d": 717,
+    "< 14d": 5974
   },
   "platform_breakdown": {
-    "GREENHOUSE_ATS": 6921,
-    "ARBEITNOW_DIRECT": 896,
-    "ASHBY_ATS": 433,
-    "SMARTRECRUITERS_ATS": 167,
+    "GREENHOUSE_ATS": 6920,
+    "SMARTRECRUITERS_ATS": 166,
+    "ARBEITNOW_DIRECT": 886,
+    "ASHBY_ATS": 424,
     "LEVER_ATS": 20,
-    "WORKABLE_ATS": 13,
+    "WORKABLE_ATS": 15,
     "REMOTIVE_DIRECT": 1
   },
   "payload_metrics": {
-    "uncompressed_bytes": 7690130,
-    "compressed_bytes": 686171,
-    "compression_ratio": "91.1%"
+    "uncompressed_bytes": 7668690,
+    "compressed_bytes": 675113,
+    "compression_ratio": "91.2%"
   },
   "shards": {
     "roles": {
-      "frontend": 59,
-      "backend": 182,
-      "fullstack": 79,
-      "aiml": 892,
-      "devops": 768
+      "frontend": 67,
+      "backend": 176,
+      "fullstack": 81,
+      "aiml": 897,
+      "devops": 794
     },
     "cities": {
-      "bengaluru": 239,
-      "london": 455,
-      "san_francisco": 2600,
-      "remote": 1639
+      "bengaluru": 237,
+      "london": 441,
+      "san_francisco": 2611,
+      "remote": 1636
     }
   },
   "endpoints": {
