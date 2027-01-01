@@ -1,0 +1,30 @@
+{
+  "updated_at": "2027-01-01T23:37:35.845Z",
+  "total_jobs": 155401,
+  "companies_count": 13883,
+  "boards_scraped": 820,
+  "chunks_count": 7,
+  "hygiene_metrics": {
+    "totalRaw": 420490,
+    "cleanCount": 155401,
+    "droppedInactive": 178031,
+    "droppedGhost": 400,
+    "droppedSpam": 37,
+    "droppedDuplicates": 86621
+  },
+  "index_metrics": {
+    "total_terms": 43254,
+    "compressed_bytes": 239244
+  },
+  "sources_breakdown": {
+    "direct_ats_boards": 26975,
+    "workday_enterprise": 140,
+    "smartrecruiters_enterprise": 300,
+    "simplify_community": 14937,
+    "open_apis": 3138,
+    "universe_stream": 375000,
+    "unique_published": 155401,
+    "distinct_companies": 13883
+  },
+  "version": "1.0.0-universe"
+}
