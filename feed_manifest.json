@@ -1,7 +1,7 @@
 {
   "version": "2.0.0-realtime-ats",
-  "harvested_at": "2027-01-02T06:28:08.100094+00:00",
-  "pipeline_duration_seconds": 5.39,
+  "harvested_at": "2027-01-02T06:44:36.657402+00:00",
+  "pipeline_duration_seconds": 10.73,
   "total_jobs": 7002,
   "distinct_companies": 516,
   "boards_queried": 590,
@@ -17,9 +17,9 @@
     "remote": 1247
   },
   "freshness_breakdown": {
-    "< 24h": 971,
-    "< 3d": 920,
-    "< 7d": 791,
+    "< 24h": 950,
+    "< 3d": 936,
+    "< 7d": 796,
     "< 14d": 4320
   },
   "platform_breakdown": {
@@ -31,8 +31,8 @@
     "WORKABLE_ATS": 12
   },
   "payload_metrics": {
-    "uncompressed_bytes": 6461914,
-    "compressed_bytes": 563406,
+    "uncompressed_bytes": 6461893,
+    "compressed_bytes": 563419,
     "compression_ratio": "91.3%"
   },
   "shards": {
